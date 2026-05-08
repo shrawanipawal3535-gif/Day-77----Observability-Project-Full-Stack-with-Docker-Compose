@@ -36,6 +36,10 @@ Wait for all containers to start:
 
 <img width="216" height="43" alt="image" src="https://github.com/user-attachments/assets/580b525e-07fc-4321-8304-2b937bce4008" />
 
+<img width="816" height="376" alt="Image" src="https://github.com/user-attachments/assets/1369ac26-b9f9-403d-8584-0f2894226747" />
+
+
+
 All 8 services should show as running:
 
 |Service|Port|Check|
@@ -48,6 +52,9 @@ All 8 services should show as running:
 |Promtail|9080|Internal only|
 |OTEL Collector|4317/4318|docker logs otel-collector|
 |Notes App|8000|http://localhost:8000|
+
+<img width="528" height="763" alt="Image" src="https://github.com/user-attachments/assets/e84609c0-b6a6-46d1-8d25-f204588c0f18" />
+
 
 # Task 2: Validate the Metrics Pipeline
 
@@ -64,6 +71,14 @@ Run these validation queries:
 
 <img width="520" height="273" alt="image" src="https://github.com/user-attachments/assets/dee9270c-2c80-4712-a428-9c7650a80fdd" />
 
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/edabccd6-9f54-4580-bf54-f3468918e664" />
+
+<img width="768" height="446" alt="Image" src="https://github.com/user-attachments/assets/e072cc22-6322-4ef4-a055-27c1206e33af" />
+
+<img width="768" height="417" alt="Image" src="https://github.com/user-attachments/assets/441c2b8b-cb41-4958-9a86-8d7502ad5e69" />
+
+<img width="766" height="401" alt="Image" src="https://github.com/user-attachments/assets/89eb17dc-a704-4c82-bc7b-0cd15f9ee4c4" />
+
 # Task 3: Validate the Traces Pipeline
 
 Send OTLP traces to the collector:
@@ -75,6 +90,10 @@ This simulates a two-span trace: an HTTP request that calls a database query.
 Check the debug output:
 
 <img width="455" height="34" alt="image" src="https://github.com/user-attachments/assets/3e23eaf5-5999-4690-a4fa-adf932917814" />
+
+
+
+<img width="758" height="533" alt="Image" src="https://github.com/user-attachments/assets/07fd962d-7bac-43b1-bf07-05d4fe973810" />
 
 
 
